@@ -1,0 +1,3 @@
+FastAPI
+NumPy
+Plotly # visualization
