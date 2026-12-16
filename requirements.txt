@@ -1,3 +1,15 @@
 FastAPI
+uvicorn
+python-multipart  # File uploads
+
 NumPy
-Plotly # visualization
+scipy
+imageio-ffmpeg  # Bundled FFmpeg executable
+mutagen  # Audio metadata
+
+Plotly
+matplotlib
+
+pytest
+httpx  # FastAPI TestClient
+librosa  # Reference for checking custom feature calculations
